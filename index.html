@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHATSAPP BAN WORKING TRICKS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #000000, #200000);
+            color: #fff;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 2px solid #ff0000;
+            position: relative;
+        }
+        
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 25%;
+            width: 50%;
+            height: 3px;
+            background: #ff3333;
+            border-radius: 50%;
+            filter: blur(4px);
+        }
+        
+        h1 {
+            color: #ff0000;
+            font-size: 2.8rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #ff6666;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+        
+        .rotating-image {
+            text-align: center;
+            margin: 40px 0;
+            position: relative;
+        }
+        
+        .rotating-image img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 3px solid #ff0000;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+            animation: rotate 5s linear infinite;
+            padding: 5px;
+        }
+        
+        .rotating-image::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            border: 2px dashed #ff3333;
+            animation: rotateReverse 7s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes rotateReverse {
+            from { transform: translateX(-50%) rotate(0deg); }
+            to { transform: translateX(-50%) rotate(-360deg); }
+        }
+        
+        .row {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            gap: 20px;
+        }
+        
+        .card {
+            background: linear-gradient(to bottom, #200000, #1a0000);
+            border-radius: 12px;
+            padding: 25px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border: 1px solid #500000;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            height: 10px;
+            background: linear-gradient(to right, #ff0000, #ff3333, #ff0000);
+            border-radius: 5px;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+        }
+        
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 2px solid #500000;
+            transition: transform 0.3s;
+        }
+        
+        .card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .card h3 {
+            color: #ff4444;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-shadow: 0 0 8px rgba(255, 0, 0, 0.4);
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to right, #ff0000, #cc0000);
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s;
+            border: none;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+        
+        .btn:hover::before {
+            left: 100%;
+        }
+        
+        .btn:hover {
+            background: linear-gradient(to right, #ff3333, #ff0000);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .btn i {
+            margin-right: 8px;
+        }
+        
+        .section {
+            margin: 50px 0;
+            padding: 30px;
+            background: linear-gradient(to bottom, #1a0000, #150000);
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.2);
+            border: 1px solid #500000;
+            position: relative;
+        }
+        
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(to right, #ff0000, #cc0000, #ff0000);
+            border-radius: 5px 5px 0 0;
+        }
+        
+        .section-title {
+            color: #ff0000;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 0 20px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ff0000, transparent);
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        
+        .warning {
+            color: #ff5555;
+            font-weight: bold;
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(255, 0, 0, 0.1);
+            border-left: 4px solid #ff0000;
+            text-align: center;
+            border-radius: 4px;
+        }
+        
+        .image-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .image-grid img {
+            width: 220px;
+            border-radius: 8px;
+            transition: all 0.3s;
+            border: 2px solid #500000;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .image-grid img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+            border-color: #ff0000;
+        }
+        
+        .download-link {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        ul {
+            list-style: none;
+            margin: 20px 0;
+            padding: 0;
+            text-align: center;
+        }
+        
+        ul li {
+            margin-bottom: 12px;
+            padding: 10px;
+            background: rgba(255, 0, 0, 0.1);
+            border-radius: 6px;
+            position: relative;
+            padding-left: 40px;
+            text-align: left;
+        }
+        
+        ul li::before {
+            content: '➔';
+            color: #ff0000;
+            position: absolute;
+            left: 15px;
+            font-weight: bold;
+        }
+        
+        .signature {
+            text-align: center;
+            margin-top: 30px;
+            font-style: italic;
+            color: #ff5555;
+            font-size: 1.2rem;
+            text-shadow: 0 0 8px rgba(255, 0, 0, 0.3);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            border-top: 1px solid #500000;
+            color: #ff6666;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+        }
+        
+        .pulse {
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            background: #ff0000;
+            border-radius: 50%;
+            margin: 0 5px;
+            box-shadow: 0 0 0 rgba(255, 0, 0, 0.4);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(255, 0, 0, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 0, 0, 0);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .row {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .card {
+                width: 100%;
+                max-width: 350px;
+            }
+            
+            .rotating-image img {
+                width: 180px;
+                height: 180px;
+            }
+            
+            .rotating-image::before {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WHATSAPP BAN WORKING TRICKS</h1>
+            <p class="subtitle">Exclusive Methods To Ban WhatsApp Accounts</p>
+        </header>
+        
+        <div class="rotating-image">
+            <img src="https://i.ibb.co/Q31sRB92/1000264128.png" alt="Rotating Image">
+        </div>
+        
+        <div class="row">
+            <div class="card">
+                <img src="https://i.ibb.co/WWZDBFnp/1000267111.jpg" alt="Owner">
+                <h3>Owner Number</h3>
+                <a href="https://wa.me/923237533251" class="btn"><i class="fab fa-whatsapp"></i> Contact Owner</a>
+            </div>
+            
+            <div class="card">
+                <img src="https://i.ibb.co/sJDg4Lfs/1000269421.jpg" alt="Hacking Group">
+                <h3>Join Hacking Group</h3>
+                <a href="https://chat.whatsapp.com/EW050wt6QIb8yi55mo9g43" class="btn"><i class="fas fa-users"></i> Join Group</a>
+            </div>
+            
+            <div class="card">
+                <img src="https://i.ibb.co/sJDg4Lfs/1000269421.jpg" alt="WhatsApp Channel">
+                <h3>Join WhatsApp Channel</h3>
+                <a href="https://whatsapp.com/channel/0029Vb6mVId5fM5ZiYXtrb0h" class="btn"><i class="fab fa-whatsapp"></i> Join Channel</a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">DP BAN WITH PNG</h2>
+            <p>FIRST DOWNLOAD THIS IMAGE AND SEND YOUR VICTIM</p>
+            <p>AND SAY PLEASE SEND ME BACK THIS IMAGE LOST ON MY DEVICE SO KINDLY SEND ME IMAGE</p>
+            <p class="warning">IF SEND IMAGE BACK THEN YOU REPORT IMAGE 10 TIMES</p>
+            <p>THEN WHATSAPP BAN PERMANENTLY</p>
+            
+            <div class="download-link">
+                <a href="https://www.mediafire.com/file/kyxrett54a7y6kk/WHATSAPP_BAN.webp/file" class="btn"><i class="fas fa-download"></i> DOWNLOAD IMAGE</a>
+            </div>
+            
+            <div class="download-link">
+                <a href="https://www.mediafire.com/file/31re1plnvxk67tm/WHATSAPP_BAN_SETUP.mp4/file" class="btn"><i class="fas fa-play-circle"></i> WATCH VIDEO</a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">FAKE CHAT METHOD WITH PNG</h2>
+            <p>FIRST DOWNLOAD MAIL AND CHANGE NUMBER ON LAST LINK</p>
+            <p>THEN USE FAKE CHAT WHATSAPP FIRST ENABLE FAKE CHAT THEN SEND YOUR VICTIM</p>
+            
+            <div class="image-grid">
+                <img src="https://i.ibb.co/2VRyh8p/1000268739.jpg" alt="Fake Chat 1">
+                <img src="https://i.ibb.co/MkxVpKrL/1000268740.jpg" alt="Fake Chat 2">
+                <img src="https://i.ibb.co/JR4hQJPp/1000268741.jpg" alt="Fake Chat 3">
+                <img src="https://i.ibb.co/FLJDtFR1/1000268742.jpg" alt="Fake Chat 4">
+            </div>
+            
+            <div class="download-link">
+                <a href="https://www.mediafire.com/file/ul1bv6wyuuxjqtf/ban_whatsapp.txt/file" class="btn"><i class="fas fa-envelope"></i> DOWNLOAD MAIL 1</a>
+            </div>
+            
+            <div class="download-link">
+                <a href="#" class="btn"><i class="fas fa-envelope"></i> DOWNLOAD MAIL 2</a>
+            </div>
+            
+            <div class="download-link">
+                <a href="https://www.mediafire.com/file/2zvqfsrqivgg61z/GB_WHATSAPP_FAKE_CHAT_2.25.16.82.apk/file" class="btn"><i class="fas fa-download"></i> DOWNLOAD FAKE CHAT WHATSAPP</a>
+            </div>
+            
+            <h3 class="section-title">FAKE CHAT WHATSAPP FEATURES</h3>
+            <ul>
+                <li>ANTI DELETE MESSAGE</li>
+                <li>HIDE NUMBER</li>
+                <li>HIDE DP</li>
+                <li>VOICE CHANGER</li>
+                <li>WHATSAPP BOMBER ADDED</li>
+                <li>WHATSAPP THEMES</li>
+                <li>AND MORE......</li>
+            </ul>
+            
+            <p>MAIL BASE</p>
+            <p>DOWNLOAD MAIL</p>
+            <p>CHANGE NUMBER ON MAIL</p>
+            <p>AND SEND WHATSAPP SUPPORT TEAM</p>
+            <p class="warning">AND SEND 10 MAILS ALL MAIL SEND DIFFERENT MAIL</p>
+            
+            <p class="signature">— 𝙋𝙍𝙊𝙁𝙀𝙎𝙎𝙊𝙍-𝙋𝘼𝙍𝙄</p>
+        </div>
+        
+        <footer>
+            <p><span class="pulse"></span> Disclaimer: This website is for educational purposes only. Use these methods at your own risk. <span class="pulse"></span></p>
+            <p>© 2023 WHATSAPP BAN WORKING TRICKS</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Add slight animation to cards when scrolling
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card');
+            const sections = document.querySelectorAll('.section');
+            
+            // Animate cards on load
+            setTimeout(() => {
+                cards.forEach((card, index) => {
+                    setTimeout(() => {
+                        card.style.opacity = 1;
+                        card.style.transform = 'translateY(0)';
+                    }, 200 * index);
+                });
+            }, 500);
+            
+            // Set initial state for animation
+            cards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            
+            // Add scroll animation for sections
+            window.addEventListener('scroll', () => {
+                sections.forEach(section => {
+                    const sectionTop = section.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+                    
+                    if (sectionTop < windowHeight * 0.75) {
+                        section.style.opacity = 1;
+                        section.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+            
+            // Set initial state for section animation
+            sections.forEach(section => {
+                section.style.opacity = 0;
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+            });
+            
+            // Trigger scroll once to check initial position
+            window.dispatchEvent(new Event('scroll'));
+        });
+    </script>
+</body>
+</html>
